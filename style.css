@@ -74,11 +74,6 @@ ul:first-of-type li p {
     margin: 0;
 }
 
-ul:first-of-type li everycal-button {
-    display: inline-block;
-    margin-top: 0.5rem;
-}
-
 div.newsletter {
     background-color: #971805;
     color: white;
