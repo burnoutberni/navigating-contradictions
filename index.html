@@ -5,329 +5,532 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; form-action 'self' https://lists.bhayden.at; script-src 'self' https://plausible.bhayden.at https://js.hcaptcha.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://plausible.bhayden.at https://hcaptcha.com https://*.hcaptcha.com; frame-src https://pad.riseup.net https://hcaptcha.com https://*.hcaptcha.com;">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' https://lists.bhayden.at; script-src 'self' https://plausible.bhayden.at https://js.hcaptcha.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://plausible.bhayden.at https://hcaptcha.com https://*.hcaptcha.com; frame-src https://pad.riseup.net https://hcaptcha.com https://*.hcaptcha.com;">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()">
     <title>Navigating Contradictions</title>
     <meta name="description"
         content="Navigating Contradictions ist ein Lesekreis, der sich mit linker Politik und der Herausforderung beschäftigt, die Welt in ihrer vollen Komplexität zu verstehen – insbesonders dort, wo der Druck sich „richtig“ zu positionieren als moralische Waffe eingesetzt wird.">
+    <meta name="theme-color" content="#F5D09B">
+    <meta property="og:title" content="Navigating Contradictions">
+    <meta property="og:description"
+        content="Navigating Contradictions ist ein Lesekreis, der sich mit linker Politik und der Herausforderung beschäftigt, die Welt in ihrer vollen Komplexität zu verstehen – insbesonders dort, wo der Druck sich „richtig“ zu positionieren als moralische Waffe eingesetzt wird.">
+    <meta property="og:image" content="https://navigating-contradictions.com/logo_round.png">
+    <meta property="og:type" content="website">
     <link rel="stylesheet" href="webfont-montserrat/src/index.css">
     <link rel="stylesheet" href="webfont-solway/index.css">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="logo_round.png">
+    <link rel="apple-touch-icon" href="logo_round.png">
     <script defer data-domain="navigating-contradictions.com" src="https://plausible.bhayden.at/js/script.js"></script>
+    <script defer src="scripts/main.js"></script>
 </head>
 
 <body>
-    <img src="logo_round.png">
-    <section>
-        <h1>Navigating Contradictions</h1>
-        <p><b>Navigating Contradictions</b> ist ein Lesekreis, der sich mit linker Politik und der Herausforderung
-            beschäftigt, die Welt in ihrer vollen Komplexität zu verstehen – insbesonders dort, wo der Druck sich
-            „richtig“
-            zu positionieren als moralische Waffe eingesetzt wird.</p>
-        <p>Der Lesekreis findet ungefähr alle zwei Wochen in der <a href="https://wipplinger23.org">w23</a> statt, ist
-            kostenlos und steht alljenen offen, die sich auf respektvolle Art und Weise dem jeweiligen Text annähern
-            wollen.
-        </p>
-        <p>Wir lesen meist kürzere Texte und diese gemeinsam – das bedeutet es ist nicht unbedingt notwendig, den Text
-            allein schon gelesen zu haben. Stattdessen lesen wir reihum und gehen dann in die Diskussion.</p>
-        <p>Die Texte sind auf Deutsch oder Englisch verfasst, die Diskussion findet meist auf Deutsch statt.</p>
-    </section>
+    <a class="skip-link" href="#inhalt">Zum Inhalt springen</a>
 
-    <section>
-        <h2>Nächste Termine</h2>
-        <ul>
-            <li>
-                <a href="https://www.theideasletter.org/essay/socialism-after-ai/">Socialism After AI</a>
-                <p>Evgeny Morozov (2025)</p>
-                <p>🗓️ Samstag, 9. Jänner 2027 ab 18:30 Uhr</p>
-                <p>📍 <a href="https://wipplinger23.org/">w23</a>, Wipplingerstraße 23, 1010 Wien</p>
-            </li>
-            <li>
-                <p>Text wird noch angekündigt.</p>
-                <p>🗓️ Donnerstag, 21. Jänner 2027</p>
-                <p>📍 <a href="https://wipplinger23.org/">w23</a>, Wipplingerstraße 23, 1010 Wien</p>
-            </li>
-        </ul>
-    </section>
+    <div class="sheet">
+        <header class="masthead" id="top">
+            <div class="masthead-meta">
+                <nav class="masthead-nav" aria-label="Navigation">
+                    <a href="#termine">Termine</a>
+                    <a href="#erinnerung">Erinnerung</a>
+                    <a href="#archiv">Archiv</a>
+                    <a href="#ideen">Ideen</a>
+                    <a href="#entstehung">Entstehung</a>
+                </nav>
+            </div>
 
-    <section>
-        <div class="newsletter">
-            <h2>Erinnerung für den nächsten Termin</h2>
-            <p>Wenn du Interesse an einer Erinnerung zum Lesekreis hast, kannst du dich hier anmelden. Du erhältst dann
-                circa eine Woche vor dem nächsten Termin eine Erinnerungsmail. Du kannst dich von der Erinnerung
-                jederzeit
-                wieder abmelden.</p>
-            <form method="post" action="https://lists.bhayden.at/subscription/form" class="listmonk-form">
-                <input type="hidden" name="nonce" />
-                <input id="de51d" type="hidden" name="l" checked value="de51d774-85c9-4c04-b1e8-6b0e2a1fde5d" />
-                <div class="form-inputs">
-                    <div class="input-group">
-                        <label for="email">E-Mail-Adresse</label>
-                        <input type="email" id="email" name="email" required />
-                    </div>
-                    <div class="input-group">
-                        <label for="name">Name (optional)</label>
-                        <input type="text" id="name" name="name" />
-                    </div>
-                    <div class="h-captcha" data-sitekey="c8aed986-a012-4902-a9fc-62085f043322"></div>
-                    <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
-                    <input type="submit" value="Anmelden" />
+            <div class="masthead-title-row">
+                <h1 class="masthead-title">
+                    <span>Navigating</span>
+                    <span>Contradictions</span>
+                </h1>
+                <div class="masthead-colophon" aria-hidden="true">
+                    <img src="logo_round.png" alt="" width="128" height="128">
                 </div>
-            </form>
-        </div>
-    </section>
+            </div>
+        </header>
 
-    <section>
-        <h2>Bisherige Termine</h2>
-        <ol>
-            <li>
-                <a href="https://platypus1917.org/wp-content/uploads/readings/postonemoishe_historyhelplessness.pdf">History
-                    and Helpnessness</a>
-                <p>Moishe Postone (2006)</p>
-                <p>19. Februar 2024</p>
-            </li>
-            <li>
-                <a href="https://platypus1917.org/wp-content/uploads/readings/postonemoishe_historyhelplessness.pdf">History
-                    and Helpnessness</a>
-                <p>Moishe Postone (2006)</p>
-                <p>6. März 2024</p>
-            </li>
-            <li>
-                <a href="https://platypus1917.org/wp-content/uploads/readings/postonemoishe_historyhelplessness.pdf">History
-                    and Helpnessness</a>
-                <p>Moishe Postone (2006)</p>
-                <p>20. März 2024</p>
-            </li>
-            <li>
-                <a href="http://www.freilassung.de/div/texte/rz/zorn/Zorn04.htm">Gerd Albartus ist Tod</a>
-                <p>Revolutionäre Zellen (1991)</p>
-                <p>4. April 2024</p>
-            </li>
-            <li>
-                <a
-                    href="https://k-larevue.com/en/apartheid-or-the-denial-of-politics-in-the-israeli-palestinian-conflict/">“Apartheid”
-                    or the denial of politics in the Israeli-Palestinian conflict</a>
-                <p>Bruno Karsenti & Danny Trom (2023)</p>
-                <p>15. April 2024</p>
-            </li>
-            <li>
-                <a
-                    href="https://k-larevue.com/en/apartheid-or-the-denial-of-politics-in-the-israeli-palestinian-conflict/">“Apartheid”
-                    or the denial of politics in the Israeli-Palestinian conflict</a>
-                <p>Bruno Karsenti & Danny Trom (2023)</p>
-                <p>30. April 2024</p>
-            </li>
-            <li>
-                <a
-                    href="https://ia802801.us.archive.org/23/items/AntiSemitismAndNationalSocialismMoishePostone/Anti-Semitism%20and%20National%20Socialism%20-%20Moishe%20Postone.pdf">Anti-Semitism
-                    and National Socialism</a>/<a
-                    href="https://www.ca-ira.net/verlag/leseproben/postone-deutschland_lp/">Antisemitismus und
-                    Nationalsozialismus</a>
-                <p>Moishe Postone (1980)</p>
-                <p>14. Mai 2024</p>
-            </li>
-            <li>
-                <a
-                    href="https://ia802801.us.archive.org/23/items/AntiSemitismAndNationalSocialismMoishePostone/Anti-Semitism%20and%20National%20Socialism%20-%20Moishe%20Postone.pdf">Anti-Semitism
-                    and National Socialism</a>/<a
-                    href="https://www.ca-ira.net/verlag/leseproben/postone-deutschland_lp/">Antisemitismus und
-                    Nationalsozialismus</a>
-                <p>Moishe Postone (1980)</p>
-                <p>10. Juni 2024</p>
-            </li>
-            <li>
-                🧑‍🏫 <a href="https://www.youtube.com/watch?v=eqjiznDQ3Ho">On Marx, Value, and History</a>
-                <p>Moishe Postone (2011)</p>
-                <p>18. Juni 2024</p>
-            </li>
-            <li>
-                🧑‍🏫 <a href="https://www.youtube.com/watch?v=eqjiznDQ3Ho">On Marx, Value, and History</a>
-                <p>Moishe Postone (2011)</p>
-                <p>3. Juli 2024</p>
-            </li>
-            <li>
-                🎥 <a href="https://www.youtube.com/watch?v=NrnJw-HNI3A">The Pervert's Guide to Ideology</a>
-                <p>Sophie Fiennes (2012)</p>
-                <p>17. Juli 2024</p>
-            </li>
-            <li>
-                <a href="https://www.malmoe.org/2024/08/12/gefahren-einseitiger-geschichten/">Gefahren einseitiger
-                    Geschichten</a>
-                <p>Sheri Avraham (2024)</p>
-                <p>12. August 2024</p>
-            </li>
-            <li>
-                <a href="https://www.malmoe.org/2024/08/12/gefahren-einseitiger-geschichten/">Hat Intersektionalität ein
-                    Problem mit Antisemitismus?</a>
-                <p>Karin Stögner (2022)</p>
-                <p>5. September 2024</p>
-            </li>
-            <li>
-                <a
-                    href="https://diezukunft.at/israel-als-streitfall-antisemitismus-und-die-radikale-linke-in-oesterreich-von-stephan-grigat%EF%BF%BC/">Israel
-                    als Streitfall – Antisemitismus und die radikale Linke in Österreich</a>
-                <p>Stephan Grigat (2022)</p>
-                <p>27. September 2024</p>
-            </li>
-            <li>
-                <a
-                    href="https://kommunistische-organisation.de/artikel/solidaritaet-mit-dar-al-janub-solidarity-with-dar-al-janub/">Stoppt
-                    die zionistischen, islamfeindlichen und staatlichen Angriffe auf Dar al Janub!</a>
-                <p>Dar al Janub (2024)</p>
-                <p>31. Oktober 2024</p>
-            </li>
-            <li>
-                <a href="/downloads/Drei Straenge der Wertkritik.pdf">Drei Stränge der Wertkritik</a>
-                <p>Frank Engster (2022)</p>
-                <p>11. November 2024</p>
-            </li>
-            <li>
-                <a href="/downloads/Drei Straenge der Wertkritik.pdf">Drei Stränge der Wertkritik</a>
-                <p>Frank Engster (2022)</p>
-                <p>27. November 2024</p>
-            </li>
-            <li>
-                <a href="https://www.dissentmagazine.org/article/a-foreign-policy-for-the-left/">A Foreign Policy for
-                    the
-                    Left</a>
-                [Hausaufgabe: <a
-                    href="https://commons.com.ua/en/intervyu-z-genrikom-yaakkoloyu-koordinatorom-livogo-alyansu-finlyandiya/">“We
-                    Could Not Provide Any Credible Alternatives to NATO”: Interview With Finnish Leftist Henrik
-                    Jaakkola</a>]
-                <p>Michael Walzer (2014) [Oleksandr Kyselov (2024)]</p>
-                <p>9. Dezember 2024</p>
-            </li>
-            <li>
-                <a href="https://www.prokla.de/index.php/PROKLA/article/download/70/57/116">150 Jahre „Kapital“ – und
-                    kein
-                    Ende</a>
-                <p>Michael Heinrich (2017)</p>
-                <p>6. Jänner 2025</p>
-            </li>
-            <li>
-                <a href="https://www.prokla.de/index.php/PROKLA/article/download/70/57/116">150 Jahre „Kapital“ – und
-                    kein
-                    Ende</a>
-                <p>Michael Heinrich (2017)</p>
-                <p>23. Jänner 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/Marx gegen Moskau.pdf">Einleitung von „Marx gegen Moskau“</a>
-                <p>Timm Graßmann (2024)</p>
-                <p>4. März 2025</p>
-            </li>
-            <li>
-                <a href="https://archive.today/6Ff8U">Der ehrbare Antisemitismus</a>
-                <p>Jean Améry (1969)</p>
-                <p>17. April 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/Benl - Kampf der Kulturen oder War of Ideas.pdf">Kampf der Kulturen oder War of
-                    Ideas</a>
-                <p>Andreas Benl (2017)</p>
-                <p>9. Mai 2025</p>
-            </li>
-            <li>
-                <a
-                    href="https://www.rosalux.de/fileadmin/rls_uploads/pdfs/Materialien/Materialien17_Politischer_Islam.pdf">Mit
-                    Islamisten reden! Über die Notwendigkeit von kritischem Dialog und programmatischer Einbeziehung</a>
-                <p>Ivesa Lübben, Heidi Reichinnek und Julius Dihstelhoff (2016)</p>
-                <p>3. Juni 2025</p>
-            </li>
-            <li>
-                <a href="https://adamtooze.substack.com/p/chartbook-387-what-fires-burned-at">Chartbook 387: What fires
-                    burned at Auschwitz? On the place of the Holocaust in uneven and combined development.</a>
-                <p>Adam Tooze (2025)</p>
-                <p>16. Juni 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/Hannah Arendt - Macht und Gewalt mit einem Interview von Adelbert Reif.pdf">Macht
-                    und Gewalt</a>
-                <p>Hannah Arendt (1970)</p>
-                <p>3. September 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/Hannah Arendt - Macht und Gewalt mit einem Interview von Adelbert Reif.pdf">Macht
-                    und Gewalt</a>
-                <p>Hannah Arendt (1970)</p>
-                <p>4. September 2025</p>
-            </li>
-            <li>
-                <a href="https://archive.ph/XiYzw">Interview mit Benny Morris: „Das iranische Regime ist sehr stark und
-                    sehr repressiv“</a>
-                <p>Tania Martini (2025)</p>
-                <p>23. September 2025</p>
-            </li>
-            <li>
-                <a href="https://jungle.world/artikel/2005/33/geschichte-und-ohnmacht">Geschichte und Ohnmacht</a>
-                <p>Moishe Postone (2005)</p>
-                <p>15. Oktober 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/Luigi_and_the_Last_Generation.pdf">Luigi and the Last Generation</a>
-                <p>Unbekannt (2025)</p>
-                <p>30. Oktober 2025</p>
-            </li>
-            <li>
-                <a
-                    href="/downloads/Jeffrey Herf - Israel ist antirassistisch, antikolonialistisch und antifaschistisch (und war es von Anfang an).pdf">Israel
-                    ist antirassistisch, antikolonialistisch und antifaschistisch (und war es von Anfang
-                    an)</a>
-                <p>Jeffrey Herf (2025)</p>
-                <p>18. November 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/miller.pdf">Google’s Advertising and Capital</a>
-                <p>Shane Terence Miller (2025)</p>
-                <p>11. Dezember 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/miller.pdf">Google’s Advertising and Capital</a>
-                <p>Shane Terence Miller (2025)</p>
-                <p>19. Dezember 2025</p>
-            </li>
-            <li>
-                <a href="/downloads/miller.pdf">Left Renewal in the Age of Waiting</a>
-                <p>Ben Gidley & Daniel Mang (2025)</p>
-                <p>27. Jänner 2026</p>
-            </li>
-            <li>
-                <a href="https://platypus1917.org/2024/07/09/cutrone_israel_palaestina/">Israel-Palästina und die Linke</a>
-                <p>Chris Cutrone (2024)</p>
-                <p>26. Februar 2026</p>
-            </li>
-            <li>
-                <a href="/downloads/Mark Fisher - Das allmähliche Aufkündigen der Zukunft.pdf">Das allmähliche Aufkündigen der Zukunft</a>
-                <p>Mark Fisher (2013)</p>
-                <p>19. März 2026</p>
-            </li>
-            <li>
-                <a href="https://jacobin.com/2026/05/central-planning-soviet-union-socialism">https://jacobin.com/2026/05/central-planning-soviet-union-socialism</a>
-                <p>Unbekannt</p>
-                <p>4. Juni 2026</p>
-            </li>
-        </ol>
-    </section>
+        <main id="inhalt">
+            <section class="spread" aria-label="Über den Lesekreis und nächste Termine">
+                <div class="spread-manifesto">
+                    <p class="lead">
+                        <strong>Navigating Contradictions</strong> ist ein Lesekreis, der sich mit linker Politik und der Herausforderung beschäftigt, die Welt in ihrer vollen Komplexität zu verstehen – insbesonders dort, wo der Druck sich „richtig“ zu positionieren als moralische Waffe eingesetzt wird.
+                    </p>
+                    <div class="manifesto-body">
+                        <p>Der Lesekreis findet ungefähr alle zwei Wochen in der <a href="https://wipplinger23.org">w23</a> statt, ist kostenlos und steht alljenen offen, die sich auf respektvolle Art und Weise dem jeweiligen Text annähern wollen.</p>
+                        <p>Wir lesen meist kürzere Texte und diese gemeinsam – das bedeutet es ist nicht unbedingt notwendig, den Text allein schon gelesen zu haben. Stattdessen lesen wir reihum und gehen dann in die Diskussion.</p>
+                        <p>Die Texte sind auf Deutsch oder Englisch verfasst, die Diskussion findet meist auf Deutsch statt.</p>
+                    </div>
+                </div>
 
-    <section>
-        <h2>Ideen zum Weiterlesen</h2>
-        <iframe
-            src="https://pad.riseup.net/p/navigating-contradictions-keep?showControls=true&showChat=false&showLineNumbers=false"
-            loading="lazy" tabindex="-1" width="100%" height="600" style="border: 1px solid #ccc;" title="Ideen zum Weiterlesen"
-            referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
-    </section>
+                <aside id="termine" class="spread-upcoming" aria-labelledby="heading-termine">
+                    <div class="col-head">
+                        <h2 id="heading-termine">Nächste Termine</h2>
+                    </div>
 
-    <section>
-        <h2>Materialien</h2>
-        <ul>
-            <li><a href="downloads/Poster v1.png">Poster #1</a></li>
-            <li><a href="downloads/Poster v2.png">Poster #2</a></li>
-        </ul>
-    </section>
+                    <ul class="upcoming-list">
+                        <li class="upcoming-item upcoming-item--next">
+                            <div class="upcoming-next-head">
+                                <div class="upcoming-date-line">
+                                    <span class="upcoming-issue">#37</span>
+                                    <span class="upcoming-when">Sa, 9. Jänner 2027 · ab 18:30 Uhr</span>
+                                </div>
+                                <h3 class="upcoming-title">
+                                    <a href="https://www.theideasletter.org/essay/socialism-after-ai/">Socialism After AI</a>
+                                </h3>
+                            </div>
+                            <div class="upcoming-next-details">
+                                <p class="upcoming-author">Evgeny Morozov (2025)</p>
+                                <p class="upcoming-where">
+                                    <a href="https://wipplinger23.org/">w23</a>, Wipplingerstraße 23, 1010 Wien
+                                </p>
+                                <p class="upcoming-credit">
+                                    Foto: <a href="https://www.flickr.com/photos/28253459@N06/29625935294">Internaz</a> (<a href="https://creativecommons.org/licenses/by-nc-sa/2.0/">CC BY-NC-SA 2.0</a>)
+                                </p>
+                            </div>
+                            <img class="upcoming-portrait" src="images/evgeny-morozov.webp" alt="Evgeny Morozov" width="500" height="649">
+                        </li>
 
-    <p><a href="https://gtblank.org/imprint">Impressum</a></p>
+                        <li class="upcoming-item">
+                            <div class="upcoming-date-line">
+                                <span class="upcoming-issue">#38</span>
+                                <span class="upcoming-when">Do, 21. Jänner 2027</span>
+                            </div>
+                            <h3 class="upcoming-title upcoming-title--tba">Text wird noch angekündigt.</h3>
+                            <p class="upcoming-where">
+                                <a href="https://wipplinger23.org/">w23</a>, Wipplingerstraße 23, 1010 Wien
+                            </p>
+                        </li>
+                    </ul>
+                </aside>
+            </section>
+
+            <section id="erinnerung" class="band-newsletter" aria-labelledby="heading-erinnerung">
+                <div class="newsletter-intro">
+                    <h2 id="heading-erinnerung">Erinnerung für den nächsten Termin</h2>
+                    <p>Wenn du Interesse an einer Erinnerung zum Lesekreis hast, kannst du dich hier anmelden. Du erhältst dann circa eine Woche vor dem nächsten Termin eine Erinnerungsmail. Du kannst dich von der Erinnerung jederzeit wieder abmelden.</p>
+                </div>
+
+                <form method="post" action="https://lists.bhayden.at/subscription/form" class="listmonk-form">
+                    <input type="hidden" name="nonce" />
+                    <input id="de51d" type="hidden" name="l" checked value="de51d774-85c9-4c04-b1e8-6b0e2a1fde5d" />
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="email">E-Mail-Adresse</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required />
+                        </div>
+                        <div class="field">
+                            <label for="name">Name (optional)</label>
+                            <input type="text" id="name" name="name" autocomplete="name" />
+                        </div>
+                        <div class="form-footer">
+                            <div class="h-captcha" data-sitekey="c8aed986-a012-4902-a9fc-62085f043322"></div>
+                            <script src="https://js.hcaptcha.com/1/api.js" async defer></script>
+                            <button class="submit-btn" type="submit">Anmelden</button>
+                        </div>
+                    </div>
+                </form>
+            </section>
+
+            <section id="archiv" class="band-archive" aria-labelledby="heading-archiv">
+                <div class="band-head">
+                    <h2 id="heading-archiv">Bisherige Termine</h2>
+                    <p class="archive-meta" id="archive-count" aria-live="polite">37 Sitzungen</p>
+                </div>
+
+                <div class="archive-toolbar" id="archive-controls" hidden>
+                    <div class="archive-search">
+                        <label class="sr-only" for="archive-filter">Archiv durchsuchen</label>
+                        <input type="search" id="archive-filter" placeholder="Suchen nach Titel, Autor:in, Jahr …" autocomplete="off">
+                    </div>
+                    <div class="archive-years" role="group" aria-label="Nach Jahr filtern">
+                        <button type="button" class="year-btn is-active" data-year="all">Alle</button>
+                        <button type="button" class="year-btn" data-year="2026">2026</button>
+                        <button type="button" class="year-btn" data-year="2025">2025</button>
+                        <button type="button" class="year-btn" data-year="2024">2024</button>
+                    </div>
+                    <button type="button" class="order-btn" id="archive-sort" data-order="asc" aria-label="Reihenfolge umkehren">
+                        ↑ Sortieren
+                    </button>
+                </div>
+
+                <ol class="archive-index" id="archive-list">
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#0</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://platypus1917.org/wp-content/uploads/readings/postonemoishe_historyhelplessness.pdf">History and Helplessness</a></span>
+                            <span class="row-author">Moishe Postone (2006)</span>
+                        </div>
+                        <span class="row-date">19. Februar 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#1</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://platypus1917.org/wp-content/uploads/readings/postonemoishe_historyhelplessness.pdf">History and Helplessness</a></span>
+                            <span class="row-author">Moishe Postone (2006)</span>
+                        </div>
+                        <span class="row-date">6. März 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#2</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://platypus1917.org/wp-content/uploads/readings/postonemoishe_historyhelplessness.pdf">History and Helplessness</a></span>
+                            <span class="row-author">Moishe Postone (2006)</span>
+                        </div>
+                        <span class="row-date">20. März 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#3</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="http://www.freilassung.de/div/texte/rz/zorn/Zorn04.htm">Gerd Albartus ist Tod</a></span>
+                            <span class="row-author">Revolutionäre Zellen (1991)</span>
+                        </div>
+                        <span class="row-date">4. April 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#4</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://k-larevue.com/en/apartheid-or-the-denial-of-politics-in-the-israeli-palestinian-conflict/">“Apartheid” or the denial of politics in the Israeli-Palestinian conflict</a></span>
+                            <span class="row-author">Bruno Karsenti &amp; Danny Trom (2023)</span>
+                        </div>
+                        <span class="row-date">15. April 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#5</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://k-larevue.com/en/apartheid-or-the-denial-of-politics-in-the-israeli-palestinian-conflict/">“Apartheid” or the denial of politics in the Israeli-Palestinian conflict</a></span>
+                            <span class="row-author">Bruno Karsenti &amp; Danny Trom (2023)</span>
+                        </div>
+                        <span class="row-date">30. April 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#6</span>
+                        <div class="row-main">
+                            <span class="row-title">
+                                <a href="https://ia802801.us.archive.org/23/items/AntiSemitismAndNationalSocialismMoishePostone/Anti-Semitism%20and%20National%20Socialism%20-%20Moishe%20Postone.pdf">Anti-Semitism and National Socialism</a>
+                                <span class="sep">/</span>
+                                <a href="https://www.ca-ira.net/verlag/leseproben/postone-deutschland_lp/">Antisemitismus und Nationalsozialismus</a>
+                            </span>
+                            <span class="row-author">Moishe Postone (1980)</span>
+                        </div>
+                        <span class="row-date">14. Mai 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#7</span>
+                        <div class="row-main">
+                            <span class="row-title">
+                                <a href="https://ia802801.us.archive.org/23/items/AntiSemitismAndNationalSocialismMoishePostone/Anti-Semitism%20and%20National%20Socialism%20-%20Moishe%20Postone.pdf">Anti-Semitism and National Socialism</a>
+                                <span class="sep">/</span>
+                                <a href="https://www.ca-ira.net/verlag/leseproben/postone-deutschland_lp/">Antisemitismus und Nationalsozialismus</a>
+                            </span>
+                            <span class="row-author">Moishe Postone (1980)</span>
+                        </div>
+                        <span class="row-date">10. Juni 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#8</span>
+                        <div class="row-main">
+                            <span class="row-title"><span class="bracket">[Vortrag]</span> <a href="https://www.youtube.com/watch?v=eqjiznDQ3Ho">On Marx, Value, and History</a></span>
+                            <span class="row-author">Moishe Postone (2011)</span>
+                        </div>
+                        <span class="row-date">18. Juni 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#9</span>
+                        <div class="row-main">
+                            <span class="row-title"><span class="bracket">[Vortrag]</span> <a href="https://www.youtube.com/watch?v=eqjiznDQ3Ho">On Marx, Value, and History</a></span>
+                            <span class="row-author">Moishe Postone (2011)</span>
+                        </div>
+                        <span class="row-date">3. Juli 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#10</span>
+                        <div class="row-main">
+                            <span class="row-title"><span class="bracket">[Film]</span> <a href="https://www.youtube.com/watch?v=NrnJw-HNI3A">The Pervert's Guide to Ideology</a></span>
+                            <span class="row-author">Sophie Fiennes (2012)</span>
+                        </div>
+                        <span class="row-date">17. Juli 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#11</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://www.malmoe.org/2024/08/12/gefahren-einseitiger-geschichten/">Gefahren einseitiger Geschichten</a></span>
+                            <span class="row-author">Sheri Avraham (2024)</span>
+                        </div>
+                        <span class="row-date">12. August 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#12</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://www.hagalil.com/hat-intersektionalitaet-ein-problem-mit-antisemitismus/">Hat Intersektionalität ein Problem mit Antisemitismus?</a></span>
+                            <span class="row-author">Karin Stögner (2022)</span>
+                        </div>
+                        <span class="row-date">5. September 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#13</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://diezukunft.at/israel-als-streitfall-antisemitismus-und-die-radikale-linke-in-oesterreich-von-stephan-grigat%EF%BF%BC/">Israel als Streitfall – Antisemitismus und die radikale Linke in Österreich</a></span>
+                            <span class="row-author">Stephan Grigat (2022)</span>
+                        </div>
+                        <span class="row-date">27. September 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#14</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://kommunistische-organisation.de/artikel/solidaritaet-mit-dar-al-janub-solidarity-with-dar-al-janub/">Stoppt die zionistischen, islamfeindlichen und staatlichen Angriffe auf Dar al Janub!</a></span>
+                            <span class="row-author">Dar al Janub (2024)</span>
+                        </div>
+                        <span class="row-date">31. Oktober 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#15</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Drei Straenge der Wertkritik.pdf">Drei Stränge der Wertkritik</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Frank Engster (2022)</span>
+                        </div>
+                        <span class="row-date">11. November 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#16</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Drei Straenge der Wertkritik.pdf">Drei Stränge der Wertkritik</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Frank Engster (2022)</span>
+                        </div>
+                        <span class="row-date">27. November 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2024">
+                        <span class="row-num">#17</span>
+                        <div class="row-main row-main--multi">
+                            <div class="row-entry">
+                                <span class="row-title"><a href="https://www.dissentmagazine.org/article/a-foreign-policy-for-the-left/">A Foreign Policy for the Left</a></span>
+                                <span class="row-author">Michael Walzer (2014)</span>
+                            </div>
+                            <div class="row-entry">
+                                <span class="row-title"><span class="bracket">[Hausaufgabe]</span> <a href="https://commons.com.ua/en/intervyu-z-genrikom-yaakkoloyu-koordinatorom-livogo-alyansu-finlyandiya/">“We Could Not Provide Any Credible Alternatives to NATO”: Interview With Finnish Leftist Henrik Jaakkola</a></span>
+                                <span class="row-author">Oleksandr Kyselov (2024)</span>
+                            </div>
+                        </div>
+                        <span class="row-date">9. Dezember 2024</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#18</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://www.prokla.de/index.php/PROKLA/article/download/70/57/116">150 Jahre „Kapital“ – und kein Ende</a></span>
+                            <span class="row-author">Michael Heinrich (2017)</span>
+                        </div>
+                        <span class="row-date">6. Jänner 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#19</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://www.prokla.de/index.php/PROKLA/article/download/70/57/116">150 Jahre „Kapital“ – und kein Ende</a></span>
+                            <span class="row-author">Michael Heinrich (2017)</span>
+                        </div>
+                        <span class="row-date">23. Jänner 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#20</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Marx gegen Moskau.pdf">Einleitung von „Marx gegen Moskau“</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Timm Graßmann (2024)</span>
+                        </div>
+                        <span class="row-date">4. März 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#21</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://archive.today/6Ff8U">Der ehrbare Antisemitismus</a></span>
+                            <span class="row-author">Jean Améry (1969)</span>
+                        </div>
+                        <span class="row-date">17. April 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#22</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Benl - Kampf der Kulturen oder War of Ideas.pdf">Kampf der Kulturen oder War of Ideas</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Andreas Benl (2017)</span>
+                        </div>
+                        <span class="row-date">9. Mai 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#23</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://www.rosalux.de/fileadmin/rls_uploads/pdfs/Materialien/Materialien17_Politischer_Islam.pdf">Mit Islamisten reden! Über die Notwendigkeit von kritischem Dialog und programmatischer Einbeziehung</a></span>
+                            <span class="row-author">Ivesa Lübben, Heidi Reichinnek und Julius Dihstelhoff (2016)</span>
+                        </div>
+                        <span class="row-date">3. Juni 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#24</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://adamtooze.substack.com/p/chartbook-387-what-fires-burned-at">Chartbook 387: What fires burned at Auschwitz? On the place of the Holocaust in uneven and combined development.</a></span>
+                            <span class="row-author">Adam Tooze (2025)</span>
+                        </div>
+                        <span class="row-date">16. Juni 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#25</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Hannah Arendt - Macht und Gewalt mit einem Interview von Adelbert Reif.pdf">Macht und Gewalt</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Hannah Arendt (1970)</span>
+                        </div>
+                        <span class="row-date">3. September 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#26</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Hannah Arendt - Macht und Gewalt mit einem Interview von Adelbert Reif.pdf">Macht und Gewalt</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Hannah Arendt (1970)</span>
+                        </div>
+                        <span class="row-date">4. September 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#27</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://archive.ph/XiYzw">Interview mit Benny Morris: „Das iranische Regime ist sehr stark und sehr repressiv“</a></span>
+                            <span class="row-author">Tania Martini (2025)</span>
+                        </div>
+                        <span class="row-date">23. September 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#28</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://jungle.world/artikel/2005/33/geschichte-und-ohnmacht">Geschichte und Ohnmacht</a></span>
+                            <span class="row-author">Moishe Postone (2005)</span>
+                        </div>
+                        <span class="row-date">15. Oktober 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#29</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Luigi_and_the_Last_Generation.pdf">Luigi and the Last Generation</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Unbekannt (2025)</span>
+                        </div>
+                        <span class="row-date">30. Oktober 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#30</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Jeffrey Herf - Israel ist antirassistisch, antikolonialistisch und antifaschistisch (und war es von Anfang an).pdf">Israel ist antirassistisch, antikolonialistisch und antifaschistisch (und war es von Anfang an)</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Jeffrey Herf (2025)</span>
+                        </div>
+                        <span class="row-date">18. November 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#31</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/miller.pdf">Google’s Advertising and Capital</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Shane Terence Miller (2025)</span>
+                        </div>
+                        <span class="row-date">11. Dezember 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2025">
+                        <span class="row-num">#32</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/miller.pdf">Google’s Advertising and Capital</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Shane Terence Miller (2025)</span>
+                        </div>
+                        <span class="row-date">19. Dezember 2025</span>
+                    </li>
+                    <li class="archive-row" data-year="2026">
+                        <span class="row-num">#33</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://leftrenewal.org/lraw-en/">Left Renewal in the Age of Waiting</a></span>
+                            <span class="row-author">Ben Gidley &amp; Daniel Mang (2025)</span>
+                        </div>
+                        <span class="row-date">27. Jänner 2026</span>
+                    </li>
+                    <li class="archive-row" data-year="2026">
+                        <span class="row-num">#34</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="https://platypus1917.org/2024/07/09/cutrone_israel_palaestina/">Israel-Palästina und die Linke</a></span>
+                            <span class="row-author">Chris Cutrone (2024)</span>
+                        </div>
+                        <span class="row-date">26. Februar 2026</span>
+                    </li>
+                    <li class="archive-row" data-year="2026">
+                        <span class="row-num">#35</span>
+                        <div class="row-main">
+                            <span class="row-title"><a href="/downloads/Mark Fisher - Das allmähliche Aufkündigen der Zukunft.pdf">Das allmähliche Aufkündigen der Zukunft</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                            <span class="row-author">Mark Fisher (2013)</span>
+                        </div>
+                        <span class="row-date">19. März 2026</span>
+                    </li>
+                    <li class="archive-row" data-year="2026">
+                        <span class="row-num">#36</span>
+                        <div class="row-main row-main--multi">
+                            <div class="row-entry">
+                                <span class="row-title"><a href="https://jacobin.com/2026/05/central-planning-soviet-union-socialism">Socialism Has a Future. Central Planning Doesn’t.</a></span>
+                                <span class="row-author">Interview mit Vivek Chibber (2026)</span>
+                            </div>
+                            <div class="row-entry">
+                                <span class="row-title"><a href="https://attachments.are.na/41468197/4e738d0ca83bf215f7e150b3153a69b6.pdf?1764526156">Freud and the Non-European</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                                <span class="row-author">Edward Said (2001)</span>
+                            </div>
+                            <div class="row-entry">
+                                <span class="row-title"><a href="https://leftrenewal.org/wp-content/uploads/2026/04/olag012.pdf">The Uses and Abuses of the Anti-Colonial in Global Reactionary Politics</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                                <span class="row-author">Gorkem Altinors et al (2026)</span>
+                            </div>
+                            <div class="row-entry">
+                                <span class="row-title"><a href="/downloads/Mark Fisher - Das allmähliche Aufkündigen der Zukunft.pdf">Das allmähliche Aufkündigen der Zukunft</a> <span class="bracket bracket--accent">[PDF]</span></span>
+                                <span class="row-author">Mark Fisher (2013)</span>
+                            </div>
+                        </div>
+                        <span class="row-date">4. Juni 2026</span>
+                    </li>
+                </ol>
+
+                <p class="archive-empty" id="archive-empty" hidden>Keine Einträge gefunden.</p>
+            </section>
+
+            <section id="ideen" class="band-pad" aria-labelledby="heading-ideen">
+                <div class="band-head">
+                    <h2 id="heading-ideen">Ideen zum Weiterlesen</h2>
+                    <a class="head-link" href="https://pad.riseup.net/p/navigating-contradictions-keep" target="_blank" rel="noopener noreferrer">Pad im neuen Tab öffnen ↗</a>
+                </div>
+
+                <div class="pad-frame">
+                    <iframe
+                        src="https://pad.riseup.net/p/navigating-contradictions-keep?showControls=true&showChat=false&showLineNumbers=false"
+                        loading="lazy"
+                        tabindex="-1"
+                        title="Ideen zum Weiterlesen"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        sandbox="allow-scripts allow-same-origin allow-forms"></iframe>
+                </div>
+            </section>
+
+            <section id="entstehung" class="band-about" aria-labelledby="heading-entstehung">
+                <div class="band-head">
+                    <h2 id="heading-entstehung">Entstehung</h2>
+                </div>
+
+                <div class="about-prose">
+                    <p><strong>Navigating Contradictions</strong> wurde ursprünglich von <a href="https://bhayden.at/">Bernhard Hayden</a> als Mittel gegen die Prokrastination gegründet. Denn er hatte eine <a href="https://mau.diva-portal.org/smash/record.jsf?pid=diva2%3A1866174&amp;dswid=3794">Bachelorarbeit</a> zu schreiben und musste sich dafür eine passende Theoriegrundlage erarbeiten. Da Lesen in der Runde mehr Spaß macht als allein, streute er eine offene Einladung damals noch ins <a href="https://gtblank.org">gtblank</a> in der Alten WU. Es kamen altbekannte und neue Gesichter und siehe da: Aus der Notlösung wurde eine Gewohnheit. Anfang 2026 übersiedelten wir dann in die <a href="https://wipplinger23.org/">w23</a>.</p>
+                </div>
+            </section>
+
+            <section id="materialien" class="band-materials-archive" aria-labelledby="heading-materialien">
+                <h2 id="heading-materialien">Archivierte Materialien</h2>
+                <p class="materials-note">Ältere Plakate – nicht mehr aktuell, nur noch zur Dokumentation:</p>
+                <ul class="materials-inline">
+                    <li><a href="downloads/Poster v1.png">Poster #1 (PNG)</a></li>
+                    <li><a href="downloads/Poster v2.png">Poster #2 (PNG)</a></li>
+                </ul>
+            </section>
+        </main>
+
+        <footer class="colophon">
+            <div class="colophon-left">
+                <img src="logo_round.png" alt="" width="24" height="24">
+                <span>Navigating Contradictions</span>
+            </div>
+            <a href="https://gtblank.org/imprint">Impressum</a>
+        </footer>
+    </div>
 </body>
 
 </html>
