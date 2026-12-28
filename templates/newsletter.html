@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <title>{{ .Campaign.Subject }}</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <base target="_blank">
+  <style>
+    @font-face {
+      font-family: 'Solway';
+      font-style: normal;
+      font-weight: 400;
+      src: url('https://navigating-contradictions.com/webfont-solway/Solway-Regular.woff') format('woff');
+    }
+    @font-face {
+      font-family: 'Solway';
+      font-style: normal;
+      font-weight: 700;
+      src: url('https://navigating-contradictions.com/webfont-solway/Solway-Bold.woff') format('woff');
+    }
+    @font-face {
+      font-family: 'Solway';
+      font-style: normal;
+      font-weight: 800;
+      src: url('https://navigating-contradictions.com/webfont-solway/Solway-ExtraBold.woff') format('woff');
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #F5D09B;
+      color: #14110E;
+      font-family: 'Solway', Georgia, 'Times New Roman', serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-text-size-adjust: 100%;
+      -ms-text-size-adjust: 100%;
+    }
+    img {
+      border: 0;
+      display: block;
+      line-height: 100%;
+      outline: none;
+      text-decoration: none;
+      max-width: 100%;
+      height: auto;
+    }
+    a {
+      color: #971805;
+      text-decoration: underline;
+    }
+    a:hover {
+      color: #14110E;
+    }
+    h1, h2, h3 {
+      color: #14110E;
+      margin-top: 0;
+    }
+    h1, h2 {
+      font-family: 'Solway', Georgia, 'Times New Roman', serif;
+      line-height: 1.2;
+    }
+    h3 {
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    p {
+      margin: 0 0 16px;
+    }
+    p:last-child {
+      margin-bottom: 0;
+    }
+    blockquote {
+      margin: 18px 0;
+      padding: 4px 0 4px 16px;
+      border-left: 3px solid #971805;
+      color: #4E4235;
+    }
+    hr {
+      border: 0;
+      border-top: 1px solid #C5A57A;
+      margin: 24px 0;
+    }
+    .button {
+      display: inline-block;
+      padding: 12px 24px;
+      background-color: #14110E;
+      border: 2px solid #14110E;
+      border-radius: 0;
+      color: #FDF3E2 !important;
+      font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      text-decoration: none !important;
+    }
+    .button:hover {
+      background-color: #971805;
+      border-color: #971805;
+    }
+    .content-cell {
+      background-color: #FDF3E2;
+      border: 2px solid #14110E;
+      padding: 32px;
+    }
+    @media screen and (max-width: 600px) {
+      .outer-pad {
+        padding: 16px 12px !important;
+      }
+      .masthead-title {
+        font-size: 26px !important;
+      }
+      .masthead-logo {
+        width: 52px !important;
+      }
+      .content-cell {
+        padding: 22px 18px !important;
+      }
+    }
+  </style>
+</head>
+<body style="margin: 0; padding: 0; background-color: #F5D09B; color: #14110E;">
+
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation" style="background-color: #F5D09B;">
+    <tr>
+      <td align="center" class="outer-pad" style="padding: 28px 16px 36px;">
+
+        <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation" style="max-width: 580px; margin: 0 auto;">
+
+          <!-- Broadsheet Masthead -->
+          <tr>
+            <td style="padding: 0 0 18px; border-bottom: 3px solid #14110E;">
+              <table width="100%" cellpadding="0" cellspacing="0" border="0" role="presentation">
+                <tr>
+                  <td valign="middle" style="padding-right: 16px;">
+                    <a href="https://navigating-contradictions.com" class="masthead-title" style="font-family: 'Solway', Georgia, 'Times New Roman', serif; font-size: 34px; font-weight: 800; line-height: 0.96; letter-spacing: -0.03em; text-decoration: none; color: #14110E;">
+                      <span style="display: block; color: #14110E;">Navigating</span>
+                      <span style="display: block; color: #971805;">Contradictions</span>
+                    </a>
+                  </td>
+                  <td width="76" align="right" valign="middle" style="padding-left: 16px; border-left: 1px solid #C5A57A;">
+                    <a href="https://navigating-contradictions.com" style="text-decoration: none;">
+                      <img src="https://lists.bhayden.at/uploads/navigating_contradictions_icon.png" alt="Navigating Contradictions" width="64" class="masthead-logo" style="display: block; width: 64px; height: auto;">
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Spacer -->
+          <tr>
+            <td height="22" style="font-size: 0; line-height: 0;">&nbsp;</td>
+          </tr>
+
+          <!-- Main Content Sheet -->
+          <tr>
+            <td class="content-cell" style="background-color: #FDF3E2; border: 2px solid #14110E; padding: 32px; font-family: 'Solway', Georgia, 'Times New Roman', serif; font-size: 16px; line-height: 1.65; color: #14110E;">
+              {{ template "content" . }}
+            </td>
+          </tr>
+
+          <!-- Spacer -->
+          <tr>
+            <td height="24" style="font-size: 0; line-height: 0;">&nbsp;</td>
+          </tr>
+
+          <!-- Colophon Footer -->
+          <tr>
+            <td style="padding: 16px 0 0; border-top: 2px solid #14110E; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 500; line-height: 1.55; color: #4E4235;">
+              <p style="margin: 0 0 10px;">
+                Du erhältst dieses E-Mail, weil du dich für eine Erinnerung zum
+                <a href="https://navigating-contradictions.com" style="color: #14110E; font-weight: 700; text-decoration: underline;">Navigating Contradictions</a>
+                Lesekreis angemeldet hast. Du kannst dich jederzeit davon abmelden:
+                <a href="{{ UnsubscribeURL }}" style="color: #971805; font-weight: 700; text-decoration: underline;">{{ L.T "email.unsub" }}</a>
+              </p>
+              <p style="margin: 0; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;">
+                <a href="https://gtblank.org/imprint/" style="color: #14110E; font-weight: 700; text-decoration: underline;">Impressum</a>
+                &nbsp;&nbsp;·&nbsp;&nbsp;
+                <a href="{{ MessageURL }}" style="color: #14110E; font-weight: 700; text-decoration: underline;">{{ L.T "email.viewInBrowser" }}</a>
+              </p>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+  <!-- Tracking pixel -->
+  <div style="display: none; line-height: 0;">{{ TrackView }}</div>
+
+</body>
+</html>
