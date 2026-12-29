@@ -140,23 +140,24 @@
                     <p class="archive-meta" id="archive-count" aria-live="polite">37 Sitzungen</p>
                 </div>
 
-                <div class="archive-toolbar" id="archive-controls" hidden>
-                    <div class="archive-search">
-                        <label class="sr-only" for="archive-filter">Archiv durchsuchen</label>
-                        <input type="search" id="archive-filter" placeholder="Suchen nach Titel, Autor:in, Jahr …" autocomplete="off">
+                <div class="archive-sheet">
+                    <div class="archive-toolbar" id="archive-controls" hidden>
+                        <div class="archive-search">
+                            <label class="sr-only" for="archive-filter">Archiv durchsuchen</label>
+                            <input type="search" id="archive-filter" placeholder="Suchen nach Titel, Autor:in, Jahr …" autocomplete="off">
+                        </div>
+                        <div class="archive-years" role="group" aria-label="Nach Jahr filtern">
+                            <button type="button" class="year-btn is-active" data-year="all">Alle</button>
+                            <button type="button" class="year-btn" data-year="2026">2026</button>
+                            <button type="button" class="year-btn" data-year="2025">2025</button>
+                            <button type="button" class="year-btn" data-year="2024">2024</button>
+                        </div>
+                        <button type="button" class="order-btn" id="archive-sort" data-order="asc" aria-label="Reihenfolge umkehren">
+                            ↑ Sortieren
+                        </button>
                     </div>
-                    <div class="archive-years" role="group" aria-label="Nach Jahr filtern">
-                        <button type="button" class="year-btn is-active" data-year="all">Alle</button>
-                        <button type="button" class="year-btn" data-year="2026">2026</button>
-                        <button type="button" class="year-btn" data-year="2025">2025</button>
-                        <button type="button" class="year-btn" data-year="2024">2024</button>
-                    </div>
-                    <button type="button" class="order-btn" id="archive-sort" data-order="asc" aria-label="Reihenfolge umkehren">
-                        ↑ Sortieren
-                    </button>
-                </div>
 
-                <ol class="archive-index" id="archive-list">
+                    <ol class="archive-index" id="archive-list">
                     <li class="archive-row" data-year="2024">
                         <span class="row-num">#0</span>
                         <div class="row-main">
@@ -483,7 +484,8 @@
                     </li>
                 </ol>
 
-                <p class="archive-empty" id="archive-empty" hidden>Keine Einträge gefunden.</p>
+                    <p class="archive-empty" id="archive-empty" hidden>Keine Einträge gefunden.</p>
+                </div>
             </section>
 
             <section id="ideen" class="band-pad" aria-labelledby="heading-ideen">
